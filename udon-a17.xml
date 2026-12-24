@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  OnePlus Ace 2 / 11R (udon / PHK110 / CPH2487) — Android 17 (LineageOS 24.0)
+  Forked & patched repos hosted under https://github.com/niangumujing (branch: udon-a17).
+-->
+<manifest>
+  <remote name="niangumujing" fetch="https://github.com/niangumujing" />
+  <remote name="rocko" fetch="https://github.com/rocko5498" />
+  <remote name="pj" fetch="https://github.com/pjgowtham" />
+  <remote name="icecold" fetch="https://github.com/ICECOLD90191" />
+
+  <!-- Override LineageOS build/soong for boot jars allowlist -->
+  <remove-project name="LineageOS/android_build_soong" />
+  <project path="build/soong"
+           name="android_build_soong" remote="niangumujing"
+           revision="udon-a17" groups="pdk,tradefed,sysui-studio" />
+
+  <!-- Forked & patched udon Android 17 device/vendor/kernel/hardware repos -->
+  <project path="device/oneplus/udon"
+           name="android_device_oneplus_udon" remote="niangumujing"
+           revision="udon-a17" />
+  <project path="device/oneplus/sm8450-common"
+           name="android_device_oneplus_sm8450-common" remote="niangumujing"
+           revision="udon-a17" />
+  <project path="vendor/oneplus/sm8450-common"
+           name="proprietary_vendor_oneplus_sm8450-common" remote="niangumujing"
+           revision="udon-a17" />
+  <project path="hardware/oplus"
+           name="android_hardware_oplus" remote="niangumujing"
+           revision="udon-a17" />
+  <project path="kernel/oneplus/sm8450"
+           name="android_kernel_oneplus_sm8450" remote="niangumujing"
+           revision="udon-a17" />
+  <project path="kernel/oneplus/sm8450-modules"
+           name="android_kernel_oneplus_sm8450-modules" remote="niangumujing"
+           revision="udon-a17" />
+
+  <!-- Unmodified pinned upstream repos -->
+  <project path="vendor/oneplus/udon"
+           name="android_vendor_oneplus_udon" remote="rocko"
+           revision="d2b7ad0e82f6e10c21ebbd1949844a273e59711c" />
+  <project path="kernel/oneplus/sm8450-devicetrees"
+           name="android_kernel_oneplus_sm8450-devicetrees" remote="pj"
+           revision="d8f3eb3fe8f98facd9669aa97d1247f6580e1e58" />
+  <project path="hardware/dolby"
+           name="hardware_dolby" remote="icecold"
+           revision="69bb9888e6e36f35d3d2f2d1e67840eefc3433ad" />
+</manifest>
