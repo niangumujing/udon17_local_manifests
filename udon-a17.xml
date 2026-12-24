@@ -5,6 +5,7 @@
 -->
 <manifest>
   <remote name="niangumujing" fetch="https://github.com/niangumujing" />
+  <remote name="gitlab" fetch="https://gitlab.com" />
   <remote name="rocko" fetch="https://github.com/rocko5498" />
   <remote name="pj" fetch="https://github.com/pjgowtham" />
   <remote name="icecold" fetch="https://github.com/ICECOLD90191" />
@@ -69,4 +70,9 @@
   <project path="hardware/dolby"
            name="hardware_dolby" remote="icecold"
            revision="69bb9888e6e36f35d3d2f2d1e67840eefc3433ad" />
+
+  <!-- MindTheGapps core GMS for Android 17 (CinnamonBun / LineageOS 24.0) -->
+  <project path="vendor/gapps"
+           name="MindTheGapps/vendor_gapps" remote="gitlab"
+           revision="cinnamonbun" clone-depth="1" />
 </manifest>
