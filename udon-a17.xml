@@ -75,4 +75,9 @@
   <project path="vendor/gapps"
            name="MindTheGapps/vendor_gapps" remote="gitlab"
            revision="cinnamonbun" clone-depth="1" />
+
+  <!-- Prebuilt Google Apps & Gboard replacements for udon (Git LFS, non-fork) -->
+  <project path="vendor/udon/googleapps"
+           name="vendor_udon_googleapps" remote="niangumujing"
+           revision="udon-a17" />
 </manifest>
